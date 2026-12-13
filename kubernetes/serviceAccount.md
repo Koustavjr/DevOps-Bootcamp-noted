@@ -121,4 +121,8 @@ In both of the cases, it is a good practice to disable the automatic mount of th
   Check out this [article](https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/#launch-a-pod-using-service-account-token-projection).
 
   Here, Kubernetes mounts a **short-lived token** at `/var/run/secrets/tokens/vault-token` inside the Pod. The application just reads the file. No need to call APIs or handle rotation logic manually.
+  
+- **Role and RoleBinding with SA**
+  <br>
+  Checkout this [Gist](https://gist.github.com/Koustavjr/0966055501548ae0993cb68040adbd6e)
 
