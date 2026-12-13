@@ -256,6 +256,8 @@ To mark a Node unschedulable, run:
 ```bash
 kubectl cordon $NODENAME
 ```
+Checkout this [Gist](https://gist.github.com/Koustavjr/aaa43ae59a7393a36f77cc552f2fa819)
+
 ## Miscellaneous
 
 Read about [nodeName](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/#nodename)
