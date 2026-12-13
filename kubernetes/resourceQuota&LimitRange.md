@@ -178,3 +178,4 @@ spec:
     type: Container 
 ```
 We can also define **LimitRange** for `type:Pod` and `type:PersistentVolumeClaim`. Refer to the [examples](https://kubernetes.io/docs/concepts/policy/limit-range/#what-s-next)
+Checkout [Gist](https://gist.github.com/Koustavjr/078bf39a70da7440964582a50454f024)
